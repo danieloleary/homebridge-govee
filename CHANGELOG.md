@@ -14,6 +14,7 @@ All notable changes to `@homebridge-plugins/homebridge-govee` will be documented
 - fix: listen for saturation on the main light too, not only hue
 - fix: stop a lan scan that cannot reach the network from crashing the bridge
 - fix: apply the openapi disable and refresh settings instead of asking for them to be removed
+- fix: say once when a bluetooth reading arrives for an unknown device, not on every broadcast
 
 ## v11.34.1 (2026-08-06)
 
